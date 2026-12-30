@@ -1,35 +1,16 @@
-# FreeBoxTemplate plugin
+# FreeBoxTemplate
 
 Find FEFCO and ECMA box templates, check size limits, and get flat sheet sizes with a link to the dieline editor.
 
-This branch holds the Claude plugin manifest and setup notes that connect Claude to the hosted [FreeBoxTemplate](https://freeboxtemplate.com) MCP server. The server itself runs at `https://freeboxtemplate.com/mcp`, and its code is not in this repository.
+This plugin connects Claude to the hosted [FreeBoxTemplate](https://freeboxtemplate.com) service. No sign-in is needed. The [help page](https://freeboxtemplate.com/tools/mcp) has examples, the full tool reference, and current usage limits.
 
-## Connect
-
-| Setting | Value |
-|---|---|
-| Server URL | `https://freeboxtemplate.com/mcp` |
-| Transport | Streamable HTTP |
-| Sign-in or API key | None |
-| Official MCP Registry name | `com.freeboxtemplate/box-templates` |
-
-Claude Code:
-
-```bash
-claude mcp add --transport http freeboxtemplate https://freeboxtemplate.com/mcp
-```
-
-For other apps, add the server URL as a remote MCP server. The [setup page](https://freeboxtemplate.com/tools/mcp) has more examples, the full tool reference, and current usage limits.
-
-## Tools
+## What it does
 
 All three tools are read-only.
 
-| Tool | What it does |
-|---|---|
-| `search_box_templates` | Finds box templates by name, code, category, or the box size you need. |
-| `get_box_template` | Shows the smallest and largest size and the board thicknesses a template supports. |
-| `get_box_dieline` | Works out the flat sheet size, outside size, and cut and crease lengths. Checks the fit on A4, A3, Letter, or Tabloid paper. |
+- Search box templates by name, code, category, or the box size you need.
+- See the smallest and largest size and the board thicknesses a template supports.
+- Work out the flat sheet size, outside size, and cut and crease lengths, and check the fit on A4, A3, Letter, or Tabloid paper.
 
 ## Try asking
 
@@ -39,16 +20,16 @@ All three tools are read-only.
 
 ## Good to know
 
-- The plugin runs no code on your computer. The sizes and search terms Claude sends to a tool go to `freeboxtemplate.com`.
-- The server returns numbers and links, not PDF, SVG, or DXF files. Open the editor link to preview the box in 2D and 3D, then sign in with a free account to download.
+- The sizes and search terms Claude sends to a tool go to FreeBoxTemplate. The [privacy policy](https://freeboxtemplate.com/privacy) explains how they are handled.
+- Answers contain numbers and links, not drawing files. Open the editor link to preview the box in 2D and 3D, then sign in with a free account to download.
 - Sizes work in millimeters or inches. Board thickness is in millimeters.
 - FreeBoxTemplate does not print, order, or ship boxes, and it does not create artwork.
 - Make a test sample before a production run.
 
 ## Support
 
-Email support@freeboxtemplate.com. See also the [privacy policy](https://freeboxtemplate.com/privacy) and [terms](https://freeboxtemplate.com/terms).
+Use the [contact page](https://freeboxtemplate.com/contact). See also the [terms](https://freeboxtemplate.com/terms).
 
 ## License
 
-The files in this repository are under the [MIT License](LICENSE). It does not cover the hosted service, the box templates, or the FreeBoxTemplate name and brand.
+The files in this plugin are under the MIT License. It does not cover the hosted service, the box templates, or the FreeBoxTemplate name and brand.
