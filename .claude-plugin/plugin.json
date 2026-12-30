@@ -19,8 +19,9 @@
     "ecma",
     "mcp"
   ],
-  "icon": "./assets/icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://freeboxtemplate.com/tools/mcp",
+  "supportUrl": "https://freeboxtemplate.com/contact",
   "privacyPolicyUrl": "https://freeboxtemplate.com/privacy",
   "termsOfServiceUrl": "https://freeboxtemplate.com/terms"
 }
