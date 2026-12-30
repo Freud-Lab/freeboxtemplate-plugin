@@ -1,0 +1,26 @@
+{
+  "name": "freeboxtemplate",
+  "displayName": "FreeBoxTemplate",
+  "version": "1.0.0",
+  "description": "Find FEFCO and ECMA box templates, check size limits, and get flat sheet sizes with a link to the dieline editor.",
+  "author": {
+    "name": "Moncius LLC",
+    "email": "support@freeboxtemplate.com",
+    "url": "https://freeboxtemplate.com"
+  },
+  "homepage": "https://freeboxtemplate.com/tools/mcp",
+  "repository": "https://github.com/Freud-Lab/freeboxtemplate-plugin",
+  "license": "MIT",
+  "keywords": [
+    "box-template",
+    "dieline",
+    "packaging",
+    "fefco",
+    "ecma",
+    "mcp"
+  ],
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://freeboxtemplate.com/tools/mcp",
+  "privacyPolicyUrl": "https://freeboxtemplate.com/privacy",
+  "termsOfServiceUrl": "https://freeboxtemplate.com/terms"
+}

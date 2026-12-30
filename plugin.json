@@ -1,0 +1,22 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "freeboxtemplate",
+  "version": "1.0.0",
+  "description": "Find FEFCO and ECMA box templates, check size limits, and get flat sheet sizes with a link to the dieline editor.",
+  "author": {
+    "name": "Moncius LLC",
+    "email": "support@freeboxtemplate.com",
+    "url": "https://freeboxtemplate.com"
+  },
+  "homepage": "https://freeboxtemplate.com/tools/mcp",
+  "repository": "https://github.com/Freud-Lab/freeboxtemplate-plugin",
+  "license": "MIT",
+  "keywords": [
+    "box-template",
+    "dieline",
+    "packaging",
+    "fefco",
+    "ecma",
+    "mcp"
+  ]
+}
