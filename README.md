@@ -27,6 +27,10 @@ Codex:
 codex mcp add freeboxtemplate --url https://freeboxtemplate.com/mcp
 ```
 
+Kiro:
+
+[![Add to Kiro](https://kiro.dev/images/add-to-kiro.svg)](https://kiro.dev/launch/mcp/add?name=freeboxtemplate&config=%7B%22url%22%3A%22https%3A%2F%2Ffreeboxtemplate.com%2Fmcp%22%7D)
+
 For other apps, add the server URL as a remote MCP server. The [setup page](https://freeboxtemplate.com/tools/mcp) has more examples, the full tool reference, and current usage limits.
 
 ## Tools
