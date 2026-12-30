@@ -1,10 +1,8 @@
 # FreeBoxTemplate plugin
 
-<img src="assets/icon.png" alt="FreeBoxTemplate icon" width="96" height="96">
-
 Find FEFCO and ECMA box templates, check size limits, and get flat sheet sizes with a link to the dieline editor.
 
-This repository holds the plugin manifests and setup notes that connect AI apps to the hosted [FreeBoxTemplate](https://freeboxtemplate.com) MCP server. The server itself runs at `https://freeboxtemplate.com/mcp`, and its code is not in this repository.
+This branch holds the Claude plugin manifest and setup notes that connect Claude to the hosted [FreeBoxTemplate](https://freeboxtemplate.com) MCP server. The server itself runs at `https://freeboxtemplate.com/mcp`, and its code is not in this repository.
 
 ## Connect
 
@@ -20,16 +18,6 @@ Claude Code:
 ```bash
 claude mcp add --transport http freeboxtemplate https://freeboxtemplate.com/mcp
 ```
-
-Codex:
-
-```bash
-codex mcp add freeboxtemplate --url https://freeboxtemplate.com/mcp
-```
-
-Kiro:
-
-[![Add to Kiro](https://kiro.dev/images/add-to-kiro.svg)](https://kiro.dev/launch/mcp/add?name=freeboxtemplate&config=%7B%22url%22%3A%22https%3A%2F%2Ffreeboxtemplate.com%2Fmcp%22%7D)
 
 For other apps, add the server URL as a remote MCP server. The [setup page](https://freeboxtemplate.com/tools/mcp) has more examples, the full tool reference, and current usage limits.
 
@@ -51,7 +39,7 @@ All three tools are read-only.
 
 ## Good to know
 
-- The plugin runs no code on your computer. The sizes and search terms your AI app sends to a tool go to `freeboxtemplate.com`.
+- The plugin runs no code on your computer. The sizes and search terms Claude sends to a tool go to `freeboxtemplate.com`.
 - The server returns numbers and links, not PDF, SVG, or DXF files. Open the editor link to preview the box in 2D and 3D, then sign in with a free account to download.
 - Sizes work in millimeters or inches. Board thickness is in millimeters.
 - FreeBoxTemplate does not print, order, or ship boxes, and it does not create artwork.
@@ -63,4 +51,4 @@ Email support@freeboxtemplate.com. See also the [privacy policy](https://freebox
 
 ## License
 
-The files in this repository are under the [MIT License](LICENSE). It does not cover the hosted service, the box templates, or the FreeBoxTemplate name and logo.
+The files in this repository are under the [MIT License](LICENSE). It does not cover the hosted service, the box templates, or the FreeBoxTemplate name and brand.
