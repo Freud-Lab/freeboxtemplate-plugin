@@ -1,5 +1,7 @@
 # FreeBoxTemplate plugin
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-freud-lab-freeboxtemplate-plugin-24c30560/badge.svg)](https://www.tensorblock.co/mcp/servers/github-freud-lab-freeboxtemplate-plugin-24c30560)
+
 <img src="assets/icon.png" alt="FreeBoxTemplate icon" width="96" height="96">
 
 Find FEFCO and ECMA box templates, check size limits, and get flat sheet sizes with a link to the dieline editor.
